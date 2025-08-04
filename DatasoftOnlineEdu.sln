@@ -1,0 +1,52 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineEduAPI", "OnlineEduApi\OnlineEduAPI.csproj", "{C7E20D53-F5AE-4CD6-8533-0E3830FEEFA9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineEdu.Entity", "OnlineEdu.Entity\OnlineEdu.Entity.csproj", "{36322AFC-A186-4DCF-AAD5-F855CC9ED2D0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineEdu.DataAccess", "OnlineEdu.DataAccess\OnlineEdu.DataAccess.csproj", "{71B169F5-3D16-4256-9A05-1F3F9E07BAE3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineEdu.Business", "OnlineEdu.Business\OnlineEdu.Business.csproj", "{4260F1B2-3441-4E7E-953F-1F1A883E63C0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineEdu.DTO", "OnlineEdu.DTO\OnlineEdu.DTO.csproj", "{7DD2422E-3364-46C2-B917-30805D0A544E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineEdu.WepUI", "OnlineEdu.WepUI\OnlineEdu.WepUI.csproj", "{9A77D821-285B-476C-B7A5-25E435E2F048}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C7E20D53-F5AE-4CD6-8533-0E3830FEEFA9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7E20D53-F5AE-4CD6-8533-0E3830FEEFA9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7E20D53-F5AE-4CD6-8533-0E3830FEEFA9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7E20D53-F5AE-4CD6-8533-0E3830FEEFA9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{36322AFC-A186-4DCF-AAD5-F855CC9ED2D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{36322AFC-A186-4DCF-AAD5-F855CC9ED2D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{36322AFC-A186-4DCF-AAD5-F855CC9ED2D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{36322AFC-A186-4DCF-AAD5-F855CC9ED2D0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{71B169F5-3D16-4256-9A05-1F3F9E07BAE3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71B169F5-3D16-4256-9A05-1F3F9E07BAE3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71B169F5-3D16-4256-9A05-1F3F9E07BAE3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71B169F5-3D16-4256-9A05-1F3F9E07BAE3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4260F1B2-3441-4E7E-953F-1F1A883E63C0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4260F1B2-3441-4E7E-953F-1F1A883E63C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4260F1B2-3441-4E7E-953F-1F1A883E63C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4260F1B2-3441-4E7E-953F-1F1A883E63C0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7DD2422E-3364-46C2-B917-30805D0A544E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DD2422E-3364-46C2-B917-30805D0A544E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7DD2422E-3364-46C2-B917-30805D0A544E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7DD2422E-3364-46C2-B917-30805D0A544E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A77D821-285B-476C-B7A5-25E435E2F048}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A77D821-285B-476C-B7A5-25E435E2F048}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A77D821-285B-476C-B7A5-25E435E2F048}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A77D821-285B-476C-B7A5-25E435E2F048}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

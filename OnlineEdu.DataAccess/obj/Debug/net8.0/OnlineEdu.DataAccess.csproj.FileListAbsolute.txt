@@ -1,0 +1,15 @@
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.DataAccess\obj\Debug\net8.0\OnlineEdu.DataAccess.csproj.AssemblyReference.cache
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.DataAccess\obj\Debug\net8.0\OnlineEdu.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.DataAccess\obj\Debug\net8.0\OnlineEdu.DataAccess.AssemblyInfoInputs.cache
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.DataAccess\obj\Debug\net8.0\OnlineEdu.DataAccess.AssemblyInfo.cs
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.DataAccess\obj\Debug\net8.0\OnlineEdu.DataAccess.csproj.CoreCompileInputs.cache
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.DataAccess\bin\Debug\net8.0\OnlineEdu.DataAccess.deps.json
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.DataAccess\bin\Debug\net8.0\OnlineEdu.DataAccess.dll
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.DataAccess\bin\Debug\net8.0\OnlineEdu.DataAccess.pdb
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.DataAccess\bin\Debug\net8.0\OnlineEdu.Entity.dll
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.DataAccess\bin\Debug\net8.0\OnlineEdu.Entity.pdb
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.DataAccess\obj\Debug\net8.0\OnlineEd.EAC0992C.Up2Date
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.DataAccess\obj\Debug\net8.0\OnlineEdu.DataAccess.dll
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.DataAccess\obj\Debug\net8.0\refint\OnlineEdu.DataAccess.dll
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.DataAccess\obj\Debug\net8.0\OnlineEdu.DataAccess.pdb
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.DataAccess\obj\Debug\net8.0\ref\OnlineEdu.DataAccess.dll

@@ -1,0 +1,14 @@
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.Entity\bin\Debug\net8.0\OnlineEdu.Entity.deps.json
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.Entity\bin\Debug\net8.0\OnlineEdu.Entity.runtimeconfig.json
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.Entity\bin\Debug\net8.0\OnlineEdu.Entity.dll
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.Entity\bin\Debug\net8.0\OnlineEdu.Entity.pdb
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.Entity\obj\Debug\net8.0\OnlineEdu.Entity.csproj.AssemblyReference.cache
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.Entity\obj\Debug\net8.0\OnlineEdu.Entity.GeneratedMSBuildEditorConfig.editorconfig
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.Entity\obj\Debug\net8.0\OnlineEdu.Entity.AssemblyInfoInputs.cache
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.Entity\obj\Debug\net8.0\OnlineEdu.Entity.AssemblyInfo.cs
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.Entity\obj\Debug\net8.0\OnlineEdu.Entity.csproj.CoreCompileInputs.cache
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.Entity\obj\Debug\net8.0\OnlineEdu.Entity.dll
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.Entity\obj\Debug\net8.0\refint\OnlineEdu.Entity.dll
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.Entity\obj\Debug\net8.0\OnlineEdu.Entity.pdb
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.Entity\obj\Debug\net8.0\OnlineEdu.Entity.genruntimeconfig.cache
+C:\ASP.NET.Core.Wep.API\DatasoftOnlineEdu\OnlineEdu.Entity\obj\Debug\net8.0\ref\OnlineEdu.Entity.dll

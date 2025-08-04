@@ -1,0 +1,19 @@
+﻿using OnlineEdu.DTO.DTOs.CourseCategoryDtos;
+using OnlineEdu.Entity.Entities;
+
+using AutoMapper;
+
+namespace OnlineEduAPI.Mapping
+{
+	public class CourseCategoryMapping: Profile
+	{
+		public CourseCategoryMapping()
+		{
+
+			CreateMap<CreateCourseCategoryDto, CourseCategory>().ReverseMap();
+			CreateMap<UpdateCourseCategoryDto, CourseCategory>().ReverseMap();
+			CreateMap<ResultCourseCategoryDto, CourseCategory>().ReverseMap();
+
+		}
+	}
+}

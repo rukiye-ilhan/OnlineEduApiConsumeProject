@@ -1,0 +1,433 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.wepui\\services\\roleservices\\iroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|solutionrelative:onlineedu.wepui\\services\\roleservices\\iroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.wepui\\services\\roleservices\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|solutionrelative:onlineedu.wepui\\services\\roleservices\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.wepui\\dtos\\roledtos\\createroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|solutionrelative:onlineedu.wepui\\dtos\\roledtos\\createroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.wepui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|solutionrelative:onlineedu.wepui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.wepui\\dtos\\roledtos\\updateroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|solutionrelative:onlineedu.wepui\\dtos\\roledtos\\updateroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.wepui\\dtos\\roledtos\\resultroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|solutionrelative:onlineedu.wepui\\dtos\\roledtos\\resultroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.wepui\\mappings\\generalmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|solutionrelative:onlineedu.wepui\\mappings\\generalmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.wepui\\views\\role\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|solutionrelative:onlineedu.wepui\\views\\role\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.wepui\\areas\\admin\\views\\blogcategory\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|solutionrelative:onlineedu.wepui\\areas\\admin\\views\\blogcategory\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.wepui\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|solutionrelative:onlineedu.wepui\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.wepui\\services\\userservices\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|solutionrelative:onlineedu.wepui\\services\\userservices\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.wepui\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|solutionrelative:onlineedu.wepui\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.wepui\\services\\userservices\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|solutionrelative:onlineedu.wepui\\services\\userservices\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.wepui\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|solutionrelative:onlineedu.wepui\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.wepui\\validators\\customerrordescriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|solutionrelative:onlineedu.wepui\\validators\\customerrordescriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.wepui\\views\\register\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|solutionrelative:onlineedu.wepui\\views\\register\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.wepui\\wwwroot\\login-form-07\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|solutionrelative:onlineedu.wepui\\wwwroot\\login-form-07\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.wepui\\views\\uilayout\\layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|solutionrelative:onlineedu.wepui\\views\\uilayout\\layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36322AFC-A186-4DCF-AAD5-F855CC9ED2D0}|OnlineEdu.Entity\\OnlineEdu.Entity.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.entity\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36322AFC-A186-4DCF-AAD5-F855CC9ED2D0}|OnlineEdu.Entity\\OnlineEdu.Entity.csproj|solutionrelative:onlineedu.entity\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.wepui\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|solutionrelative:onlineedu.wepui\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.wepui\\onlineedu.wepui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9A77D821-285B-476C-B7A5-25E435E2F048}|OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj|solutionrelative:onlineedu.wepui\\onlineedu.wepui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71B169F5-3D16-4256-9A05-1F3F9E07BAE3}|OnlineEdu.DataAccess\\OnlineEdu.DataAccess.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.dataaccess\\context\\onlineeducontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71B169F5-3D16-4256-9A05-1F3F9E07BAE3}|OnlineEdu.DataAccess\\OnlineEdu.DataAccess.csproj|solutionrelative:onlineedu.dataaccess\\context\\onlineeducontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71B169F5-3D16-4256-9A05-1F3F9E07BAE3}|OnlineEdu.DataAccess\\OnlineEdu.DataAccess.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.dataaccess\\onlineedu.dataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{71B169F5-3D16-4256-9A05-1F3F9E07BAE3}|OnlineEdu.DataAccess\\OnlineEdu.DataAccess.csproj|solutionrelative:onlineedu.dataaccess\\onlineedu.dataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71B169F5-3D16-4256-9A05-1F3F9E07BAE3}|OnlineEdu.DataAccess\\OnlineEdu.DataAccess.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.dataaccess\\migrations\\20250803082415_mig_relation_between_course_and_appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71B169F5-3D16-4256-9A05-1F3F9E07BAE3}|OnlineEdu.DataAccess\\OnlineEdu.DataAccess.csproj|solutionrelative:onlineedu.dataaccess\\migrations\\20250803082415_mig_relation_between_course_and_appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36322AFC-A186-4DCF-AAD5-F855CC9ED2D0}|OnlineEdu.Entity\\OnlineEdu.Entity.csproj|c:\\asp.net.core.wep.api\\datasoftonlineedu\\onlineedu.entity\\entities\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36322AFC-A186-4DCF-AAD5-F855CC9ED2D0}|OnlineEdu.Entity\\OnlineEdu.Entity.csproj|solutionrelative:onlineedu.entity\\entities\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IRoleService.cs",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Services\\RoleServices\\IRoleService.cs",
+              "RelativeDocumentMoniker": "OnlineEdu.WepUI\\Services\\RoleServices\\IRoleService.cs",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Services\\RoleServices\\IRoleService.cs",
+              "RelativeToolTip": "OnlineEdu.WepUI\\Services\\RoleServices\\IRoleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T20:52:56.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateRoleDto.cs",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\DTOs\\RoleDtos\\CreateRoleDto.cs",
+              "RelativeDocumentMoniker": "OnlineEdu.WepUI\\DTOs\\RoleDtos\\CreateRoleDto.cs",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\DTOs\\RoleDtos\\CreateRoleDto.cs",
+              "RelativeToolTip": "OnlineEdu.WepUI\\DTOs\\RoleDtos\\CreateRoleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T20:46:23.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ResultRoleDto.cs",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\DTOs\\RoleDtos\\ResultRoleDto.cs",
+              "RelativeDocumentMoniker": "OnlineEdu.WepUI\\DTOs\\RoleDtos\\ResultRoleDto.cs",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\DTOs\\RoleDtos\\ResultRoleDto.cs",
+              "RelativeToolTip": "OnlineEdu.WepUI\\DTOs\\RoleDtos\\ResultRoleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T16:18:46.087Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UpdateRoleDto.cs",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\DTOs\\RoleDtos\\UpdateRoleDto.cs",
+              "RelativeDocumentMoniker": "OnlineEdu.WepUI\\DTOs\\RoleDtos\\UpdateRoleDto.cs",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\DTOs\\RoleDtos\\UpdateRoleDto.cs",
+              "RelativeToolTip": "OnlineEdu.WepUI\\DTOs\\RoleDtos\\UpdateRoleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T20:48:54.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Services\\RoleServices\\RoleService.cs",
+              "RelativeDocumentMoniker": "OnlineEdu.WepUI\\Services\\RoleServices\\RoleService.cs",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Services\\RoleServices\\RoleService.cs",
+              "RelativeToolTip": "OnlineEdu.WepUI\\Services\\RoleServices\\RoleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T09:07:27.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Program.cs",
+              "RelativeDocumentMoniker": "OnlineEdu.WepUI\\Program.cs",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Program.cs",
+              "RelativeToolTip": "OnlineEdu.WepUI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:32:28.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GeneralMapping.cs",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Mappings\\GeneralMapping.cs",
+              "RelativeDocumentMoniker": "OnlineEdu.WepUI\\Mappings\\GeneralMapping.cs",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Mappings\\GeneralMapping.cs",
+              "RelativeToolTip": "OnlineEdu.WepUI\\Mappings\\GeneralMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T20:44:04.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Areas\\Admin\\Views\\BlogCategory\\Index.cshtml",
+              "RelativeDocumentMoniker": "OnlineEdu.WepUI\\Areas\\Admin\\Views\\BlogCategory\\Index.cshtml",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Areas\\Admin\\Views\\BlogCategory\\Index.cshtml",
+              "RelativeToolTip": "OnlineEdu.WepUI\\Areas\\Admin\\Views\\BlogCategory\\Index.cshtml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:40:11.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Views\\Role\\Index.cshtml",
+              "RelativeDocumentMoniker": "OnlineEdu.WepUI\\Views\\Role\\Index.cshtml",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Views\\Role\\Index.cshtml",
+              "RelativeToolTip": "OnlineEdu.WepUI\\Views\\Role\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:33:12.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Services\\UserServices\\UserService.cs",
+              "RelativeDocumentMoniker": "OnlineEdu.WepUI\\Services\\UserServices\\UserService.cs",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Services\\UserServices\\UserService.cs",
+              "RelativeToolTip": "OnlineEdu.WepUI\\Services\\UserServices\\UserService.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAA5wDMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T11:20:02.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "OnlineEdu.WepUI\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "OnlineEdu.WepUI\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T15:46:01.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RoleController.cs",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Controllers\\RoleController.cs",
+              "RelativeDocumentMoniker": "OnlineEdu.WepUI\\Controllers\\RoleController.cs",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Controllers\\RoleController.cs",
+              "RelativeToolTip": "OnlineEdu.WepUI\\Controllers\\RoleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T16:17:28.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Services\\UserServices\\IUserService.cs",
+              "RelativeDocumentMoniker": "OnlineEdu.WepUI\\Services\\UserServices\\IUserService.cs",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Services\\UserServices\\IUserService.cs",
+              "RelativeToolTip": "OnlineEdu.WepUI\\Services\\UserServices\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T08:31:14.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RegisterController.cs",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Controllers\\RegisterController.cs",
+              "RelativeDocumentMoniker": "OnlineEdu.WepUI\\Controllers\\RegisterController.cs",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Controllers\\RegisterController.cs",
+              "RelativeToolTip": "OnlineEdu.WepUI\\Controllers\\RegisterController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T10:16:18.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CustomErrorDescriber.cs",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Validators\\CustomErrorDescriber.cs",
+              "RelativeDocumentMoniker": "OnlineEdu.WepUI\\Validators\\CustomErrorDescriber.cs",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Validators\\CustomErrorDescriber.cs",
+              "RelativeToolTip": "OnlineEdu.WepUI\\Validators\\CustomErrorDescriber.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAuwC8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:22:16.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SignUp.cshtml",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Views\\Register\\SignUp.cshtml",
+              "RelativeDocumentMoniker": "OnlineEdu.WepUI\\Views\\Register\\SignUp.cshtml",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Views\\Register\\SignUp.cshtml",
+              "RelativeToolTip": "OnlineEdu.WepUI\\Views\\Register\\SignUp.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAQwE4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T12:08:38.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\wwwroot\\login-form-07\\index.html",
+              "RelativeDocumentMoniker": "OnlineEdu.WepUI\\wwwroot\\login-form-07\\index.html",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\wwwroot\\login-form-07\\index.html",
+              "RelativeToolTip": "OnlineEdu.WepUI\\wwwroot\\login-form-07\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-08-03T12:15:03.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Layout.cshtml",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Views\\UILayout\\Layout.cshtml",
+              "RelativeDocumentMoniker": "OnlineEdu.WepUI\\Views\\UILayout\\Layout.cshtml",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\Views\\UILayout\\Layout.cshtml",
+              "RelativeToolTip": "OnlineEdu.WepUI\\Views\\UILayout\\Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T12:07:32.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.Entity\\Entities\\AppUser.cs",
+              "RelativeDocumentMoniker": "OnlineEdu.Entity\\Entities\\AppUser.cs",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.Entity\\Entities\\AppUser.cs",
+              "RelativeToolTip": "OnlineEdu.Entity\\Entities\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T11:19:13.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20250803082415_mig_relation_between_course_and_appuser.cs",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.DataAccess\\Migrations\\20250803082415_mig_relation_between_course_and_appuser.cs",
+              "RelativeDocumentMoniker": "OnlineEdu.DataAccess\\Migrations\\20250803082415_mig_relation_between_course_and_appuser.cs",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.DataAccess\\Migrations\\20250803082415_mig_relation_between_course_and_appuser.cs",
+              "RelativeToolTip": "OnlineEdu.DataAccess\\Migrations\\20250803082415_mig_relation_between_course_and_appuser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T08:24:15.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.Entity\\Entities\\Course.cs",
+              "RelativeDocumentMoniker": "OnlineEdu.Entity\\Entities\\Course.cs",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.Entity\\Entities\\Course.cs",
+              "RelativeToolTip": "OnlineEdu.Entity\\Entities\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T17:28:31.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OnlineEdu.WepUI.csproj",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj",
+              "RelativeDocumentMoniker": "OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj",
+              "RelativeToolTip": "OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-02T14:36:34.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\appsettings.json",
+              "RelativeDocumentMoniker": "OnlineEdu.WepUI\\appsettings.json",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.WepUI\\appsettings.json",
+              "RelativeToolTip": "OnlineEdu.WepUI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-02T16:47:26.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "OnlineEdu.DataAccess.csproj",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.DataAccess\\OnlineEdu.DataAccess.csproj",
+              "RelativeDocumentMoniker": "OnlineEdu.DataAccess\\OnlineEdu.DataAccess.csproj",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.DataAccess\\OnlineEdu.DataAccess.csproj",
+              "RelativeToolTip": "OnlineEdu.DataAccess\\OnlineEdu.DataAccess.csproj",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwBIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-02T15:11:21.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OnlineEduContextFactory.cs",
+              "DocumentMoniker": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.DataAccess\\Context\\OnlineEduContextFactory.cs",
+              "RelativeDocumentMoniker": "OnlineEdu.DataAccess\\Context\\OnlineEduContextFactory.cs",
+              "ToolTip": "C:\\ASP.NET.Core.Wep.API\\DatasoftOnlineEdu\\OnlineEdu.DataAccess\\Context\\OnlineEduContextFactory.cs",
+              "RelativeToolTip": "OnlineEdu.DataAccess\\Context\\OnlineEduContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T14:34:37.191Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

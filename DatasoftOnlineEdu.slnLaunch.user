@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "OnlineEduApi\\OnlineEduAPI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "OnlineEdu.WepUI\\OnlineEdu.WepUI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
